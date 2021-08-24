@@ -2,7 +2,7 @@
 
 To get started head to the Pi Tool home page:
 
-> https://pagethink-pi.com/
+> https://pagethink-pi.com/admin
 
 In the upper right corner select:
 
