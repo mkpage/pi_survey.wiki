@@ -13,3 +13,4 @@ Enter login credentials. If you do not have a login please email Fred Satchell a
 > fsatchel@pagethink.com
 
 
+Once you have successfully logged in you will have access to the host of Pi tools.
