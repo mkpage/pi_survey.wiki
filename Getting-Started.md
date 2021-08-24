@@ -1,0 +1,15 @@
+# Getting Started
+
+To get started head to the Pi Tool home page:
+
+> https://pagethink-pi.com/
+
+In the upper right corner select:
+
+> Client Login
+
+Enter login credentials. If you do not have a login please email Fred Satchell at:
+
+> fsatchel@pagethink.com
+
+
